@@ -313,6 +313,7 @@ Hybrid servers can load both mods and plugins, but they are not a magic compatib
 - [FastAsyncWorldEdit](https://github.com/IntellectualSites/FastAsyncWorldEdit) — High-performance WorldEdit fork for large edits. **Specialized**
 - [WorldGuard](https://enginehub.org/worldguard/) — Region protection and rules engine.
 - [BuildersUtilities](https://github.com/Arcaniax-Development/Builders-Utilities) — Building utilities for creative workflows.
+- [Bayzyl](https://github.com/sagedeutschle/Bayzyl) — In-game build planner that breaks structures into survival construction stages and traces water leaks and sculk vibrations. **Experimental**
 - [VoxelSniper](https://github.com/IntellectualSites/fastasyncvoxelsniper) — Brush-based terrain and building tool.
 - [PlotSquared](https://github.com/IntellectualSites/PlotSquared) — Plot management for creative, prison, and build servers.
 - [GoBrush](https://www.spigotmc.org/resources/gobrush.23118/) — Terrain brush plugin. **Commercial / Legacy-compatible**
