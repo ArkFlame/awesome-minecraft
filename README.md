@@ -640,6 +640,10 @@ Removed from the main list: random direct downloads, abandoned PvP clients, and 
 - [Mine-imator](https://www.mineimator.com/) — Minecraft animation software.
 - [Chunky](https://chunky-dev.github.io/docs/) — Path-traced Minecraft renderer.
 
+### Skin and Profile Images
+
+- [MCSkinTools PFP Maker](https://mcskintools.com/minecraft-pfp-maker) — Free browser tool that renders an existing Minecraft skin or Java profile skin as a 2D or 3D 1024×1024 PNG avatar; uploaded skins render locally, with no sign-up. **Specialized / Closed-source**
+
 ### Data Packs Commands and Generators
 
 - [misode Data Pack Generators](https://misode.github.io/) — Data pack, worldgen, loot table, predicate, and command generators. **Recommended**
