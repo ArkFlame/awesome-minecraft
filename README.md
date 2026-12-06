@@ -659,6 +659,7 @@ Removed from the main list: random direct downloads, abandoned PvP clients, and 
 - [WorldPainter](https://www.worldpainter.net/) — World generation and map painting tool.
 - [World Machine](https://www.world-machine.com/) — Terrain generation software used by advanced map creators. **Commercial**
 - [Terra](https://github.com/PolyhedralDev/Terra) — World generation platform.
+- [MC Seed Map](https://mcseedmap.com/) — Browser seed map for Java and Bedrock: biomes, structures, strongholds and spawn for any seed, updated for each release.
 
 ### Modpack Authoring
 
