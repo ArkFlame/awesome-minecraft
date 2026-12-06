@@ -645,6 +645,7 @@ Removed from the main list: random direct downloads, abandoned PvP clients, and 
 - [misode Data Pack Generators](https://misode.github.io/) — Data pack, worldgen, loot table, predicate, and command generators. **Recommended**
 - [MCStacker](https://mcstacker.net/) — Command generator for Java Edition. **Recommended**
 - [Minecraft Tools](https://minecraft.tools/) — Command and JSON text generators.
+- [MC Toolbox](https://mctoolbox.net/) — Java and Bedrock command generators (/give, /summon, /execute, /tellraw) with commands tested on real servers for each release.
 - [Data Pack Upgrader](https://misode.github.io/upgrader/) — Data pack migration tooling.
 - [Spyglass](https://github.com/SpyglassMC/Spyglass) — Language server and tooling for Minecraft data packs.
 - [sandstone](https://github.com/TheMrZZ/sandstone) — TypeScript framework for data packs.
