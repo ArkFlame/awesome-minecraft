@@ -625,6 +625,7 @@ Removed from the main list: random direct downloads, abandoned PvP clients, and 
 - [Async Profiler](https://github.com/async-profiler/async-profiler) — Low-overhead Java profiler.
 - [mclogs](https://mclo.gs/) — Minecraft log sharing and analysis.
 - [Geyser Dump Viewer](https://dump.geysermc.org/) — Geyser configuration and debug dump viewer.
+- [ClientBench](https://clientbench.org/) — Open, reproducible FPS and frame-time benchmarks of Minecraft Java clients against vanilla, with raw data for every run. **Specialized**
 
 ---
 
