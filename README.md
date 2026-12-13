@@ -679,6 +679,7 @@ Removed from the main list: random direct downloads, abandoned PvP clients, and 
 - [itzg/docker-minecraft-bedrock-server](https://github.com/itzg/docker-minecraft-bedrock-server) — Containerized Bedrock server.
 - [itzg/mc-router](https://github.com/itzg/mc-router) — Routes Minecraft connections by hostname.
 - [itzg/mc-monitor](https://github.com/itzg/mc-monitor) — Health check and status utility.
+- [PingGuard](https://t.me/PingGuardAppBot?start=src_github) — Telegram bot that monitors Minecraft Java and Bedrock servers (also Rust, CS2, GMod and FiveM) and sends down/up alerts, with uptime graphs, Pterodactyl auto-restart and a free trial. **Commercial**
 - [Docker Compose](https://docs.docker.com/compose/) — Useful for multi-container server stacks.
 
 ### Panels
