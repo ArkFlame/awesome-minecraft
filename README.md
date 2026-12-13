@@ -690,6 +690,7 @@ Removed from the main list: random direct downloads, abandoned PvP clients, and 
 - [AMP](https://cubecoders.com/AMP) — Commercial game server management panel.
 - [MCSManager](https://mcsmanager.com/) — Web panel for game server management.
 - [FeatherPanel](https://featherpanel.com/) — Open-source (AGPL-3.0) game server panel; servers run in Docker containers via the FeatherWings daemon.
+- [SeedHost](https://seedhost.org/) — MIT-licensed desktop manager that lets friends take turns hosting one Minecraft Java world on Windows or Linux x64. **Specialized (beta)**
 
 ### Backups
 
