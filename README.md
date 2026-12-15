@@ -625,6 +625,7 @@ Removed from the main list: random direct downloads, abandoned PvP clients, and 
 - [Async Profiler](https://github.com/async-profiler/async-profiler) — Low-overhead Java profiler.
 - [mclogs](https://mclo.gs/) — Minecraft log sharing and analysis.
 - [Geyser Dump Viewer](https://dump.geysermc.org/) — Geyser configuration and debug dump viewer.
+- [will-it-break](https://master5724.github.io/will-it-break/) — Checks Paper/Spigot plugin jars against the real Paper API of each version (1.20.4 to 26.4) before a server upgrade; in-browser or CLI, open source (MIT). **Specialized**
 
 ---
 
