@@ -656,6 +656,7 @@ Removed from the main list: random direct downloads, abandoned PvP clients, and 
 - [NBTExplorer](https://github.com/jaquadro/NBTExplorer) — NBT editor for Minecraft files.
 - [NBT Studio](https://github.com/tryashtar/nbt-studio) — Modern NBT editor.
 - [WorldPainter](https://www.worldpainter.net/) — World generation and map painting tool.
+- [PixelArtHive Minecraft Pixel Art Generator](https://pixelarthive.com/minecraft-pixel-art-generator) — Convert an image into block art and export a Java schematic for WorldEdit or Litematica. **Specialized**
 - [World Machine](https://www.world-machine.com/) — Terrain generation software used by advanced map creators. **Commercial**
 - [Terra](https://github.com/PolyhedralDev/Terra) — World generation platform.
 
