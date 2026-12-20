@@ -658,6 +658,7 @@ Removed from the main list: random direct downloads, abandoned PvP clients, and 
 - [WorldPainter](https://www.worldpainter.net/) — World generation and map painting tool.
 - [World Machine](https://www.world-machine.com/) — Terrain generation software used by advanced map creators. **Commercial**
 - [Terra](https://github.com/PolyhedralDev/Terra) — World generation platform.
+- [Pixel Circles](https://pixelcircles.com/) — Minecraft circle generator up to 1000 blocks wide with thin, thick and filled block counts and a .litematic schematic download for Litematica on Java. **Specialized**
 
 ### Modpack Authoring
 
