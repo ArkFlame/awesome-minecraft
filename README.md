@@ -288,6 +288,7 @@ Hybrid servers can load both mods and plugins, but they are not a magic compatib
 - [ServerUtils](https://github.com/AEtherSurfer/ServerUtils) — Utility commands and administration helpers. **Specialized**
 - [Plan](https://github.com/plan-player-analytics/Plan) — Player analytics and server activity insights.
 - [spark](https://spark.lucko.me/) — Performance profiler for servers, clients, and proxies.
+- [VoteBridge](https://github.com/DevKayo/VoteBridge) — Vote reward plugin with a built-in Votifier v1/v2 listener for Paper, Spigot, Folia, Velocity, and BungeeCord. **Specialized**
 
 ### Permissions Economy and Placeholders
 
