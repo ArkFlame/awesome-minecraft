@@ -666,6 +666,7 @@ Removed from the main list: random direct downloads, abandoned PvP clients, and 
 - [Prism Launcher](https://prismlauncher.org/) — Useful for isolated modpack testing.
 - [Modrinth App](https://modrinth.com/app) — Useful for Modrinth-first pack workflows.
 - [CurseForge App](https://www.curseforge.com/download/app) — Useful for CurseForge pack workflows.
+- [Jarhead](https://github.com/Kevfied/jarhead) — A modpack manager for Minecraft: builds a modpack from a folder of jars, resolves mods, flags conflicts, and LAN-syncs it to friends with signed self-updates. **Specialized**
 - [PackSquash](https://github.com/ComunidadAylas/PackSquash) — Optimizes generated resource and data packs.
 
 ---
